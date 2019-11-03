@@ -55,39 +55,102 @@ We assume that people of almost all ages can use this webapp as it has Bangla an
 So, anyone who doesn’t know English can easily use this webapp.
 
 3. Requirements:
-    3.1 Functional Requirements:
-No more hassle for finding roommate or finding a suitable house for you. From our webapp you can easily rent a house or post your house rental Ad in your webapp with a  small subscription fees. There will be English and Bangla features of our webapp. So, anyone who doesn’t know English can still use our webapp. And for those who are using our webapp for the first time they can find a short tutorial of how to use our webapp and how to post their house rent Ad in our website. You can also see the review of other client who stayed in the house previously to have a clear vision of the house owner’s behavior or something else.
+   3.1   Functional Requirements:
+•	Database (MySQL) for the information
+•	Have login platforms 
+•	The web application shall be able to take, edit and update and later check them later on
+1.  Use case Name: Add Rental Ad to the System 
+Actor: Admin
+Scenario/Description:
+•	User have to select what type of add he/she wants to give like Flat/ Single Room/ Double Room/ Roommate.
+•	Secondly, User have to give his/her Username/ Email Address /Mobile Number and a password for your future login.
+•	Thirdly, User have to give full detail address of user house like specially the House Number, Road, Block (If any), Area, Building color (Not mandatory. Just for identification of the client when he/she comes to see the house), Furnished/Non-Furnished, CCTV Camera Yes/No, Security Yes/No, Parking Yes/No, Rent Per Month, Generator Yes/No, and other information’s for client to easily find your location. The most important information User needs to give is the date when house will be available (Like user flat will be available from November, so click on the November icon. From that the client will be able to know that the room will be available from November).
+•	The next thing User have to give is his/her Full name/Nickname and Contact Number with whom the client will contact. Next, user have to give user or someone else’s NID No. and their Full name for the security purpose which will not be displayed to the clients.
+•	User need to upload some photos of the rooms or the photo of the room for which user want a roommate to give user client a clear perspective how user room looks like. The better the photos the better chances of attracting client easily.
+•	Lastly, user have to submit how much user house rent is. And if the house rent is negotiable do click on the negotiable tick mark.
+•	If user are giving an Ad for roommate user have to give some other information’s of users like user Occupation (Student/Job Holder). And if user student then user have to give user University/ College/ School name or if user is a job holder then give the name of the company in which user work in and the id card number of user’s company. Lastly, user have to give some information (Name + Contact) of someone else like user Relative/ Brother/ Friend for the security of the client. We are taking the info’s for the possible scenario’s like suppose client bag or something valuable got stolen and the roommate just flew somewhere or there’s something happened with User and the client need to contact some of your near ones so that he can inform them about your condition.
+•	User have to pay a small subscription fee for one month which is only 50 BDT. You can pay the amount through Bkash or Credit card. User have to give all this information once. After the submission of all user information’s user won’t be needing to give these information’s again. Just login and post Ad. And if you want to change the info you can always do that by login into our web application and edit them from the admin panel.
+Exception:
+•	Page not found
+•	No database connection
+Precondition:
+•	Admin must be accessed  the URL of add course from the browser
+ Post Condition:
+•	Admin successfully added the House Rental Ad.
+•	Unsuccessful adding the House Rental Ad.
+•	Stay in same page showing error message.
+Exception: Stay in the same page if possible.
 
-User Registration:
-Well, you can post your house rental Ad by giving a small subscription fees and filling out some information’s which will be helpful for the clients.
-1.	Firstly, you have to select what type of add you want to give like Flat/ Single Room/ Double Room/ Roommate.
-2.	Secondly, you have to give your Username/ Email Address /Mobile Number and a password for your future login.
-3.	Thirdly, you have to give full detail address of your house like specially the House Number, Road, Block (If any), Area, Building color (Not mandatory. Just for identification of the client when he/she comes to see the house), Furnished/Non-Furnished, CCTV Camera Yes/No, Security Yes/No, Parking Yes/No, Rent Per Month, Generator Yes/No,  and other information’s for client to easily find your location. The most important information you need to give is the date when your house will be available (Like your flat will be available from November, so click on the November icon. From that the client will be able to know that the room will be available from November).
-4.	The next thing you have to give is your Full name/Nickname and Contact Number with whom the client will contact. Next, you have to give your or someone else’s NID No. and their Full name for the security purpose which will not be displayed to the clients.
-5.	You need to upload some photos of the rooms or the photo of the room for which you want a roommate to give your client a clear perspective how your room looks like. The better the photos the better chances of attracting client easily.
-6.	Lastly, you have to submit how much your house rent is. And if the house rent is negotiable do click on the negotiable tick mark.  
-7.	If you are giving an Ad for roommate you have to give some other information’s of yours like your Occupation (Student/Job Holder). And if your student then you have to give your University/ College/ School name or if you’re a job holder then give the name of the company in which you work in and the id card number of your company. Lastly, you have to give some information (Name + Contact) of someone else like your Relative/ Brother/ Friend for the security of the client. We are taking the info’s for the possible scenario’s like suppose client bag or something valuable got stolen and the roommate just flew somewhere or there’s something happened with you and the client need to contact some of your near ones so that he can inform them about your condition.
-8.	You have to pay a small subscription fee for one month which is only 50 BDT. You can pay the amount through Bkash or Credit card.
-You have to give all these information once. After the submission of all your information’s you won’t be needing to give these information’s again. Just login and post your Ad. And if you want to change the info you can always do that by login into our webapp and edit them from the admin panel. 
+ 2. Use case Name: Delete Rental Ad from the System
+Actor: Admin
+Scenario/Description:
+•	Admin can delete Rental Ad from the system
+Exception:
+•	Page not found
+•	No database connection
 
-Login:
-A user can login anytime using the username and password he/she gave while registration. If the user forgets his/her username or password he/she can easily retrieve the password/ username by clicking on the forgot password/username. The user will then get a verification code on the phone or a reset link in the mail so that he can reset the password. The user can find his/her username by giving the registered mobile number in the forgot username box.
-Search:
-Searching feature allows you to find the accurate things you are searching for. You can search for Flat, Single room, Double Room, Roommate.  There is a filtering bar. From the filtration bar you can filter your area and rent budget. So, if you live in Mohammadpur area you can search only Mohammadpur area available rooms. And if you have a fixed budget for house rent you can fix your budget from the budget filter and after that you will be able to see only those houses rent Ads which are in your budget.
-After your searching is complete click any of the rental Ad to see detail information about that house like House Owner Name, Owner Contact, House Name (If Any), House Number, Road, Block (If any), Area, Building color (If Any), House Rent Possible Month, House agreement etc. You will be also able to see their reviews which were given by the people who had lived there before. By seeing the reviews, you can easily predict about the house owner, their facilities.
-Search result in map view:
-1.	Search results can be viewed on a map. On the map, the relevant and closest houses according to the user’s position are shown.
-2.	A specific pin will represent a specific house location. On each pin there should be an information link. 
+Precondition:
+•	Admin must be accessed the URL of delete course from the browser
 
-Search by area or budget:
-There is a unique feature of ours which is you can search using area or budget. By that you will find all the houses which are in that area or which are in that budget range including Flat/ Single Room/ Double room/ Roommate.
-3.2 Non-functional Requirements:
-•	Performance: The last aspects of the application environment we need to touch on is ensuring that the app is fast (performance) and bug-free (debugging). This section is entirely theoretical, it’s just so you know what to expect later on when we come across some of these terms. Performance is achieved through various methods of optimization. Contrary to the word’s meaning, in application development optimization often has several layers and is rarely the change that immediately brings about the perfect solution.
+Post Condition:
+•	Successfully deleted the Rental Ad.
+•	Unsuccessful deleting the Rental Ad.
+•	Stay in same page showing error message.
 
-•	Safety: User details like phone number NID no etc. will be kept safe and encrypted so that user can have a safe experience while giving his/her information. Encryption and decryption, Alerts, Users behavior monitoring will provide proper safety to clients. Also if the device gets lost to prevent misuse by another person user can take help from hotline and with proper confirmation instant log out would trigger to render secured service.  
+Exception: Stay in the same page if possible.
+3. Use Case Name: House search to the System
+Actor:  Admin
+Scenario/Description:
+•	Searching feature allows user to find the accurate things user are searching for. User can search for Flat, Single room, Double Room, Roommate.  
+•	There is a filtering bar. From the filtration bar you can filter your area and rent budget. So, if you live in Mohammadpur area you can search only Mohammadpur area available rooms.
+•	If user have a fixed budget for house rent user can fix user budget from the budget filter and after that user will be able to see only those houses rent Ads which are in user budget.
+•	After user searching is complete click any of the rental Ad to see detail information about that house like House Owner Name, Owner Contact, House Name (If Any), House Number, Road, Block (If any), Area, Building color (If Any), House Rent Possible Month, House agreement etc. You will be also able to see their reviews which were given by the people who had lived there before. By seeing the reviews, you can easily predict about the house owner, their facilities.
+Exception
+•	Required page not found.
+•	No database connection.
+Precondition
+•	Admin must access the URL of login page from web browser.
 
-•	Quality: With better and easier User Interface we will meet the standards of quality and prevent errors and flaws in the application.
+Post condition
+•	Searched House details have been found successfully
+•	Buffering for slow connection
+•	Stay in the same page showing error message.
+Exception: Stay in the same page if possible
 
+3.2    Non-Functional Requirements: 
+This part requires to be extra careful on the small details of the project such as:
+•	Sign-Up User name: 
+1.	the user name must have more than 3 characters and will not
+                      accept any punctuation marks for the teachers. 
+                 2.  The user will log in with their individual IDs.
+                 3.  The field cannot be empty when login 
+
+•	Sign-Up  password: 
+1.	The passwords should be alphanumeric 
+2.	There cannot be any empty field
+3.	The password must be between 4 to 10 characters
+4.	The password cannot be the username or user ID
+•	Sessions:
+1.	When inactive for a long time, the user will be logged out automatically
+2.	The page will reload itself every 5 minutes
+•	Cookies:
+1.	Cookies implemented for better User Experience
+2.	Cookies will be implemented in login
+
+Other than all of those, we have to take care of the following aspects:
+•	Performance Parameters
+•	Operation
+•	User Interface 
+•	Resource management
+•	Documentation
+•	Reliability
+•	Security
+•	Quality
+•	Safety
+•	Verification
+•	Recover ability
+•	Maintainability
+•	Environmental requirements
 
 
 
